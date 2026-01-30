@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: skm8
+  description: Python app that displays time - named skm8
+  annotations:
+    github.com/project-slug: Backstage-IDP-PoC/skm8
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name:  Backstage_PoC/skm8/main
+spec:
+  type: service
+  owner: development
+
+  lifecycle: experimental
